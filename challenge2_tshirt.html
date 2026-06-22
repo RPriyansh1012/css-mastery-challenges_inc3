@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Challenge 2 – I ♥ NY T-Shirt</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f5f5f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        /* T-shirt wrapper — needs position so absolute children work */
+        #shirt-container {
+            position: relative;
+            display: inline-block;
+        }
+
+        /* Relative position shifts shirt 10px right */
+        img {
+            position: relative;
+            left: 10px;
+            width: 300px;
+            z-index: 1;
+        }
+
+        /* All three text spans sit on top of the shirt */
+        .first,
+        .heart,
+        .last {
+            position: absolute;
+            z-index: 2;
+            font-weight: bold;
+        }
+
+        .first {
+            font-size: 3em;
+            color: black;
+            top: 80px;
+            left: 90px;
+        }
+
+        .heart {
+            font-size: 3em;
+            color: black;
+            top: 80px;
+            left: 125px;
+        }
+
+        .last {
+            font-size: 3em;
+            color: black;
+            top: 135px;
+            left: 90px;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="shirt-container">
+        <span class="first">I</span>
+        <span class="heart">&#9829;</span>
+        <span class="last">NYC</span>
+        <div>
+            <img src="tshirt.png" alt="T-Shirt">
+        </div>
+    </div>
+
+</body>
+</html>
